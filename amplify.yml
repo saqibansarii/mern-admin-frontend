@@ -3,6 +3,10 @@ frontend:
   phases:
     preBuild:
       commands:
+        - nvm install 16
+        - nvm use 16
+        - node --version
+        - npm --version
         - npm install --legacy-peer-deps
     build:
       commands:
